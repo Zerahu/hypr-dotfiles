@@ -1,0 +1,4 @@
+# Wallpaper images
+scripts/WallpaperSplitter/*.png
+scripts/WallpaperSplitter/*.jpg
+scripts/toggle_state
